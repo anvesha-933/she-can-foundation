@@ -1,0 +1,557 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donate | She Can Foundation</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#fffaf5;
+}
+/* NAVBAR */
+
+nav{
+    height:70px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 5%;
+    background:white;
+    box-shadow:0 2px 15px rgba(0,0,0,0.08);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.logo h2{
+    color:#d95c8b;
+    font-size:22px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:15px;
+}
+
+.nav-btn{
+    text-decoration:none;
+    padding:10px 18px;
+    border-radius:25px;
+    font-weight:600;
+    color:#4b3f55;
+    transition:.3s;
+}
+
+.nav-btn:hover{
+    transform:translateY(-3px);
+}
+
+.home{
+    background:#ffd6e7;
+}
+
+.about{
+    background:#e8d7ff;
+}
+
+.volunteer{
+    background:#ffe7c7;
+}
+
+.our-story{
+    background:#d8f5e5;
+}
+
+.donate{
+    background:#d8f5e5;
+}
+
+.active{
+    border:2px solid #d95c8b;
+}
+
+/* HERO */
+
+.donate-hero{
+
+    min-height:70vh;
+
+    background:
+    linear-gradient(
+    rgba(217,92,139,0.35),
+    rgba(168,109,179,0.35)
+    ),
+    url("donate.png");
+
+    background-size:cover;
+    background-position:center;
+
+    padding:120px 8% 80px;
+
+    text-align:center;
+}
+
+.donate-hero h1{
+    font-size:4rem;
+    color:white;
+    margin-bottom:20px;
+}
+
+.donate-hero p{
+    color:white;
+    font-size:1.2rem;
+    max-width:700px;
+    margin:auto;
+    margin-bottom:50px;
+}
+/* QUOTE */
+
+.quote-section{
+    background:#fdecef;
+    padding:80px 10%;
+    text-align:center;
+}
+
+.quote-section h2{
+    color:#d95c8b;
+    margin-bottom:20px;
+}
+
+.quote-section p{
+    max-width:800px;
+    margin:auto;
+    font-size:1.2rem;
+    line-height:1.8;
+}
+
+.donate-btn{
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    border-radius:30px;
+    background:#d95c8b;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.donate-btn:hover{
+    background:#c0487a;
+}
+
+/* POPUP */
+
+.modal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+    z-index:999;
+}
+
+.modal-content{
+    background:white;
+    width:90%;
+    max-width:500px;
+    margin:5% auto;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    position:relative;
+}
+
+.close{
+    position:absolute;
+    top:15px;
+    right:20px;
+    font-size:28px;
+    cursor:pointer;
+}
+
+.modal-content input{
+    width:100%;
+    padding:12px;
+    margin:12px 0;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+.qr-code{
+    width:220px;
+    margin-top:20px;
+    border-radius:10px;
+}
+
+/* ======================
+   MOBILE RESPONSIVE
+====================== */
+@media (max-width:768px){
+
+    /* NAVBAR */
+
+    nav{
+        flex-direction:column;
+        height:auto;
+        padding:15px 10px;
+        gap:15px;
+    }
+
+    .logo{
+        flex-direction:column;
+        text-align:center;
+        gap:5px;
+    }
+
+    .logo img{
+        width:60px;
+        height:60px;
+    }
+
+    .logo-text h2{
+        font-size:20px;
+    }
+
+    .logo-text span{
+        font-size:10px;
+        letter-spacing:2px;
+    }
+
+    nav ul{
+        width:100%;
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:8px;
+    }
+
+    nav ul li{
+        list-style:none;
+    }
+
+    nav ul li a{
+        padding:8px 14px;
+        font-size:14px;
+        border-radius:20px;
+    }
+
+}
+</style>
+</head>
+
+<body>
+<nav>
+
+<div class="logo">
+    <img src="she can logo.jfif" alt="She Can Foundation Logo">
+    <h2>She Can Foundation</h2>
+</div>
+
+<ul>
+    <li><a href="home.html" class="nav-btn home">Home</a></li>
+    <li><a href="about.html" class="nav-btn about ">About</a></li>
+    <li><a href="volunteer.html" class="nav-btn volunteer">Volunteer</a></li>
+    <li><a href="Our Story.html" class="nav-btn our-story">Our Story</a></li>
+    <li><a href="Donate.html" class="nav-btn donate active">Donate</a></li>
+</ul>
+
+</nav>
+<!-- HERO -->
+
+
+<section class="donate-hero">
+
+<div>
+
+<h1>Support Our Mission</h1>
+
+<p>
+Every contribution creates opportunities for women.
+</p>
+
+</div>
+
+
+</section>
+<!-- QUOTE -->
+
+<section class="quote-section">
+
+<h2>Together We Can Create Change</h2>
+
+<p>
+"Empowering women is not just the right thing to do,
+it is the smart thing to do. Your donation helps provide
+education, mentorship and leadership opportunities to
+women who deserve a brighter future."
+</p>
+
+<button class="donate-btn"
+onclick="openDonationForm()">
+
+Donate Now
+
+</button>
+
+</section>
+
+<!-- POPUP FORM -->
+
+<div class="modal"
+id="donationModal">
+
+<div class="modal-content">
+
+<span class="close"
+onclick="closeDonationForm()">
+&times;
+</span>
+
+<h2>Donate To She Can Foundation</h2>
+
+<input
+type="text"
+placeholder="Full Name"
+required>
+
+<input
+type="tel"
+placeholder="Mobile Number"
+required>
+
+<h3>Scan QR To Donate</h3>
+
+<img
+src="QR.png"
+alt="QR Code"
+class="qr-code">
+
+</div>
+
+</div>
+
+<script>
+
+function openDonationForm(){
+document.getElementById(
+"donationModal"
+).style.display="block";
+}
+
+function closeDonationForm(){
+document.getElementById(
+"donationModal"
+).style.display="none";
+}
+
+window.onclick=function(event){
+
+let modal=
+document.getElementById(
+"donationModal");
+
+if(event.target==modal){
+modal.style.display="none";
+}
+
+}
+
+</script>
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-left">
+
+            <h2>She Can Foundation</h2>
+
+            <p>
+                Empowering women through education,
+                mentorship, leadership, and community support.
+                Together, we create opportunities for growth,
+                confidence, and positive change.
+            </p>
+
+        </div>
+
+        <div class="footer-right">
+
+            <h3>Contact Us</h3>
+
+            <a href="mailto:info@shecanfoundation.org">
+                📧 info@shecanfoundation.org
+            </a>
+
+            <a href="tel:+919876543210">
+                📱 +91 98765 43210
+            </a>
+
+            <a href="https://www.instagram.com/shecanfoundation"
+               target="_blank">
+                📸 Instagram
+            </a>
+
+            <a href="https://www.linkedin.com/company/shecanfoundation/"
+               target="_blank">
+                💼 LinkedIn
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 She Can Foundation | All Rights Reserved
+        </p>
+
+    </div>
+
+</footer>
+
+<style>
+
+/* ======================
+   FOOTER
+====================== */
+
+.footer{
+
+    background:linear-gradient(
+        135deg,
+        #d95c8b,
+        #a86db3
+    );
+
+    color:white;
+
+    padding:50px 8% 20px;
+
+    margin-top:0px;
+}
+
+.footer-content{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:60px;
+
+    margin-bottom:30px;
+}
+
+.footer-left{
+
+    flex:1;
+}
+
+.footer-left h2{
+
+    font-size:30px;
+
+    margin-bottom:15px;
+}
+
+.footer-left p{
+
+    line-height:1.8;
+
+    max-width:500px;
+}
+
+.footer-right{
+
+    flex:1;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:flex-start;
+}
+
+.footer-right h3{
+
+    font-size:24px;
+
+    margin-bottom:20px;
+}
+
+.footer-right a{
+
+    text-decoration:none;
+
+    color:white;
+
+    margin:10px 0;
+
+    font-size:16px;
+
+    transition:0.3s;
+}
+
+.footer-right a:hover{
+
+    transform:translateX(8px);
+
+    color:#fdecef;
+}
+
+.footer-bottom{
+
+    border-top:1px solid rgba(255,255,255,0.3);
+
+    text-align:center;
+
+    padding-top:20px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .footer-content{
+
+        flex-direction:column;
+
+        text-align:center;
+    }
+
+    .footer-right{
+
+        align-items:center;
+    }
+
+}
+
+</style>
+
+</body>
+</html>
+
